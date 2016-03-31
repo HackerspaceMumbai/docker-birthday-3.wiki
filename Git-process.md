@@ -1,4 +1,4 @@
-Welcome to the docker-birthday-3 wiki!
+# Welcome to the docker-birthday-3 wiki!
 
 All Pull Requests need to be made against the stage branch. Pull Requests made against master will be REJECTED.
 
@@ -11,7 +11,7 @@ Please make sure you merge the latest commits from stage into your pull request 
 `# add remote repo if you haven't already`
 `git remote add upstream git@github.com:MumbaiHackerspace/docker-birthday-3.org.git`
 
-`# fetch and incorporate upstream changes`
+## Fetch and incorporate upstream changes`
 
 `git fetch upstream`
 
@@ -19,15 +19,10 @@ Please make sure you merge the latest commits from stage into your pull request 
 
 `git pull --rebase upstream stage`
 
-`# go back to your branch and resolve the issues`
+## Go back to your branch and resolve the issues
 
 `git checkout large-bug-fix-issue-19`
 
 `git rebase stage`
+
 Optional: Install editorconfig plugin on your editor/IDE, in order to maintain consistence file formatting.
-
-'How to run it locally
-
-`cd app_directory`
-`npm install`
-`npm start`
