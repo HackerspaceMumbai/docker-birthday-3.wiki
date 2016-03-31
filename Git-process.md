@@ -26,6 +26,8 @@ Please make sure you merge the latest commits from stage into your pull request 
 `git rebase stage`
 Optional: Install editorconfig plugin on your editor/IDE, in order to maintain consistence file formatting.
 
-How to run it locally
+'How to run it locally
 
-Install node
+`cd app_directory`
+`npm install`
+`npm start`
